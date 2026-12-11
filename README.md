@@ -1,6 +1,6 @@
 # KDE Plasma 6 Application Launcher (Folders)
 
-> [Читати українською (README.uk.md)](README.uk.md)
+**English** | [Українська](README.uk.md)
 
 A drop-in fork of the native **KDE Plasma 6 Application Launcher (Kickoff)** that adds **app folder tiles** inside the **Favorites** section — preserving 100% of KDE's native appearance, themes, search, categories, places, and power controls.
 
