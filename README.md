@@ -48,8 +48,8 @@ If `kpackagetool6` is not installed:
 ### Option 1: Automatic Install (Recommended)
 
 ```bash
-git clone <YOUR_REPO_URL> kickoff-folders
-cd kickoff-folders
+git clone https://github.com/Giraf1k/Tiled-menu.git
+cd Tiled-menu
 ./install.sh
 ```
 

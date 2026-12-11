@@ -48,8 +48,8 @@
 ### Спосіб 1: Автоматичний скрипт (рекомендовано)
 
 ```bash
-git clone <URL_ВАШОГО_РЕПОЗИТОРІЮ> kickoff-folders
-cd kickoff-folders
+git clone https://github.com/Giraf1k/Tiled-menu.git
+cd Tiled-menu
 ./install.sh
 ```
 
