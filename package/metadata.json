@@ -1,0 +1,25 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "plasma-devel@kde.org",
+                "Name": "KDE Plasma Team & Custom Folders Extension"
+            }
+        ],
+        "Category": "Application Launchers",
+        "Description": "Standard KDE Application Launcher (Kickoff) with app folders in Favorites",
+        "Description[uk]": "Стандартне меню запуску KDE (Kickoff) із плитками-папками в розділі «Улюблене»",
+        "EnabledByDefault": true,
+        "Icon": "start-here-kde",
+        "Id": "com.local.kickoff.folders",
+        "License": "GPL-2.0+",
+        "Name": "Application Launcher (Folders)",
+        "Name[uk]": "Меню запуску (з папками)",
+        "Version": "1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-Provides": [
+        "org.kde.plasma.launchermenu"
+    ]
+}

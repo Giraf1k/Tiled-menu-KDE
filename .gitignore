@@ -1,0 +1,17 @@
+# Compiled / generated Qt & KDE files
+*.qmlc
+*.jsc
+*.mo
+package/contents/locale/
+
+# Packaged archives
+*.plasmoid
+*.tar.gz
+*.zip
+
+# Editor & OS files
+.DS_Store
+*~
+*.swp
+.vscode/
+.idea/
